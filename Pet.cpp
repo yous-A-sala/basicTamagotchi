@@ -1,5 +1,6 @@
 #include "Pet.h"
 
+using namespace std;
 
 Pet::Pet() {
 	petName = "MissingNo";
@@ -15,10 +16,13 @@ Pet::Pet(const string& name) {
 	moodLv = 50;
 	strengthLv = 50;
 }
-void Pet::SetHunger(int hung) { hungerLv = (hung < 0) ? 0 : ((hung > 100) ? 100 : hung);}
+
+//Pet::Pet() : petName("Unknown"), hungerLv(50), energyLv(50), moodLv(50), strengthLv(50) {}
+
+void Pet::SetHunger(int hung) { hungerLv = (hung < 0) ? 0 : ((hung > 100) ? 100 : hung); }
 void Pet::SetEnergy(int ener) { energyLv = (ener < 0) ? 0 : ((ener > 100) ? 100 : ener); }
 void Pet::SetMood(int mood) { moodLv = (mood < 0) ? 0 : ((mood > 100) ? 100 : mood); }
-void Pet::SetStrength(int str) { strengthLv = (str < 0) ? 0 : ((str > 100) ? 100 : str);}
+void Pet::SetStrength(int str) { strengthLv = (str < 0) ? 0 : ((str > 100) ? 100 : str); }
 void Pet::SetName(const string& nam) { petName = nam; }
 string Pet::GetName() const { return petName; }
 int Pet::GetHunger() const { return hungerLv; }

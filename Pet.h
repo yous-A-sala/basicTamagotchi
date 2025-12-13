@@ -2,18 +2,19 @@
 #include <iostream>
 //#include <string>
 //#include <algorithm>
-using namespace std;
+// using namespace std;
 
 class Pet {
 public:
 	Pet();
-	Pet(const string& name);
+	Pet(const std::string& name);
+	virtual ~Pet() = default;
 	void SetHunger(int);
 	void SetEnergy(int);
 	void SetMood(int);
 	void SetStrength(int);
-	void SetName(const string&);
-	string GetName() const;
+	void SetName(const std::string&);
+	std::string GetName() const;
 	int GetHunger() const;
 	int GetEnergy() const;
 	int GetMood() const;
@@ -22,19 +23,19 @@ public:
 	void Sleep();
 	void Feed();
 	virtual void Play() = 0; // test one function different
-	void Exercise();
-	void Battle();
+	virtual void Exercise();
+	virtual void Battle();
 	bool Condition();
 
 	void NextHour();
-	void PrintStatus() const;
+	virtual void PrintStatus() const;
 
 	virtual void Talk() const = 0;
 	virtual void Face() const = 0;
-	virtual string GetType() const = 0;
+	virtual std::string GetType() const = 0;
 
 private:
-	string petName;
+	std::string petName;
 	int hungerLv;
 	int energyLv;
 	int moodLv;

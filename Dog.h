@@ -1,6 +1,7 @@
 #pragma once
 
 #include "Pet.h"
+using namespace std;
 
 class Dog : public Pet {
 public:

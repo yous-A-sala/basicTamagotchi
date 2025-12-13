@@ -181,7 +181,7 @@ int main() {
         }
 
         if (chosenPet->Condition() == false) {
-            cout << chosenPet->GetName() << "fainted from one low status\n";
+            cout << chosenPet->GetName() << " fainted from one low status\n";
             cout << "   _   \n";
             cout << " _| |_  \n";
             cout << "|_RIP_| \n";

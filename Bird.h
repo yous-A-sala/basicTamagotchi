@@ -1,13 +1,14 @@
 #pragma once
 
 #include "Pet.h"
+using namespace std;
 
 class Bird : public Pet {
 public:
 	Bird() : Pet() {}
 
 	void Play() override {
-		cout << GetName() << " flys around, gains 10" << endl;
+		cout << GetName() << " flies around, gains 20" << endl;
 		SetMood(GetMood() + 20);
 	}
 	Bird(const string& name) : Pet(name) {}
